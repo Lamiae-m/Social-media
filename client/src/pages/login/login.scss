@@ -1,0 +1,82 @@
+.login{
+    height: 100vh;
+    background-color: #569BAB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: monospace;
+    .card{
+        display: flex; //puisque the parent has desplay flex we give flex equal 1 to chelrens to got the same size
+        width: 50%;
+        border-radius: 8px;
+        background-color: white;
+        min-height: 400px;
+        overflow: hidden;
+
+        .left{
+            flex: 1;
+            background: linear-gradient(#fae1738e,#61131265),url("../../assets/social.png") center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            color: white;
+            
+            h1{
+                font-size: 60px;
+            }
+            p{ 
+                font-size: 16px;
+            }
+            span{ font-size: 14px;}
+            button{
+                width: 160px;
+                padding: 10px;
+                border: none;
+                background-color: white;
+                color: #4E4F4D;
+                font-weight: bold;
+                cursor: pointer;
+            }
+        }
+
+        .right{
+            flex: 1;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 35px;
+            h1{
+                color: #555;
+            }
+            form{
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+
+                input{
+                    border: none;
+                    border-bottom: 1px solid lightgray;
+                    padding: 10px;
+
+                }
+                input:focus{
+                    border:none;
+                    border-bottom: 1px solid #24739B;
+                    outline: none;  
+                }
+                button{
+                    border: none;
+                    background-color: #24739B;
+                    padding: 10px;
+                    width: 120px;
+                    color: white;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+}
